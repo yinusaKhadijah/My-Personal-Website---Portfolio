@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <!--Makes the webpage fit the screen size of the device.-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Google Fonts (Merriweather & Poppins)-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!--Connecting to CSS file-->
+    <link rel="stylesheet" href="master.css">
+    <!--Website Title-->
+    <title>Khadijah | Portfolio</title>
+  </head>
+  <body>
+
+                      <!--HEADER / Navigation Bar-->
+    <header>
+      <div class="leftHeader">
+        <!--Logo.-->
+        <a href="index.html" class="logo">Khadijah<span style="color: #52695a;">.</span></a>
+      </div>
+      <div class="middleHeader">
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="background.html">Background</a></li>
+            <li><a href="interest.html">CS Interests</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="rightHeader">
+        <!--Contact Button-->
+        <a target="_blank" href="contact.html" class="contactBtn">Contact</a>
+      </div>
+      <div class="menu-bar" id="menuBar">≡</div>
+    </header>
+
+    <!--Mobile Menu-->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="background.html">Background</a>
+      <a href="interest.html">CS Interests</a>
+      <a target="_blank" href="contact.html" class="contactBtn">Contact</a>
+    </div>
+
+                      <!--Main section-->
+    <main>
+      <!--Background Section-->
+      <section class="background-section">
+        <h2 class="title">My Background</h2>
+
+        <div class="hometown-box">
+          <h3 class="label">HOMETOWN</h3>
+          <h1 class="location">Lagos, Nigeria</h1>
+          <!--Description of my hometown Lagos-->
+          <p>Born and raised in the vibrant city of Lagos, a city that never sleeps and never stops surprising you.
+            From its busy streets and lively markets to the rhythm of Afrobeats and the taste of delicious local food.
+            Lagos offers a unique experience full of warmth and excitement. It is a place where tradition meets modern life,
+            and the spirit of the people makes it truly unforgettable.
+          </p>
+        </div>
+      </section>
+
+      <!--Video Section-->
+      <div class="video-section">
+          <video width="560" height="315" controls>
+            <source src="images/vid1.mp4" type="video/mp4">
+            <!--Fallback text if video cannot load-->
+            A video of a place in Lagos.
+          </video>
+      </div>
+      <!--Popular Spots Section-->
+      <section class="popular-spots">
+        <h2>Popular Spots in Lagos</h2>
+        <!--Intro Paragraph-->
+        <p>
+          Lagos is full of vibrant places that reflect its culture, and diversity.
+          These are some of the well-known spots that capture the spirit of the city
+          and make it such a unique place to grow up in.
+        </p>
+
+        <div class="spots-gallery">
+          <!--Location 1-->
+          <div class="spot-item">
+            <img src="images/arts-craft1.JPG" alt="Colourful paintings and artwork displayed in an outdoor market stall.">
+            <img src="images/arts-craft2.JPG" alt="Handmade crafts, jewellery, and beaded items arranged on tables at a market.">
+            <p><strong>Lekki Arts & Crafts Market</strong></p>
+          </div>
+          <!--Location 2-->
+          <div class="spot-item">
+            <img src="images/beach1.JPG" alt="Landmark Beach with a white picnic table and a palm tree.">
+            <img src="images/beach2.JPG" alt="Landmark Beach wooden lounge chairs covered with white canopy fabric arranged in a row.">
+            <p><strong>Landmark Beach</strong></p>
+          </div>
+          <!--Location 3-->
+          <div class="spot-item">
+            <img src="images/conservation-centre1.JPG" alt="The aerial view of circular buildings surrounded by dense green trees at the Lekki Conservation Centre.">
+            <img src="images/conservation-centre2.JPG" alt="A large outdoor chessboard with oversized black and white pieces beside a thatched hut at the Lekki Conservation Centre.">
+            <p><strong>Lekki Conservation Centre</strong></p>
+          </div>
+        </div>
+      </section>
+
+      <!--Popular Dishes Section-->
+      <section class="popular-dishes">
+        <h2>Popular Dishes in Lagos</h2>
+        <p>
+          Lagos brings together people from every part of Nigeria, creating a food
+          culture that is rich, diverse, and full of bold flavors. These are some of
+          the most popular dishes enjoyed across the city — comforting, vibrant, and
+          deeply connected to the communities that make Lagos unique.
+        </p>
+
+        <div class="dish-gallery">
+          <!--Dish item 1: Jollof rice and beef-->
+          <div class="dish-item">
+            <img src="images/jollof.JPG" alt="A picture of Jollof rice and beef">
+            <p class="dish-name">Jollof Rice & Beef</p>
+          </div>
+          <!--Dish item 2: Suya-->
+          <div class="dish-item">
+            <img src="images/suya.JPG" alt="A picture of Suya">
+            <p class="dish-name">Suya</p>
+          </div>
+          <!--Dish item 3: Amala, Ewedu & Gbegiri-->
+          <div class="dish-item">
+            <img src="images/amala3.JPG" alt="A picture of Amala, Ewedu and Gbegiri">
+            <p class="dish-name">Amala, Ewedu & Gbegiri</p>
+          </div>
+          <!--Dish item 4: Ofada Rice & Ayamase Sauce-->
+          <div class="dish-item">
+            <img src="images/ofada.JPG" alt="A picture of Ofada Rice & Ayamase Sauce">
+            <p class="dish-name">Ofada Rice & Ayamase Sauce</p>
+          </div>
+          <!--Dish item 5: Fried Plantain with Spicy Stewed Beef & Pepper Sauce-->
+          <div class="dish-item">
+            <img src="images/plantain.JPG" alt="A picture of Fried Plantain with Spicy Stewed Beef & Pepper Sauce">
+            <p class="dish-name">Fried Plantain with Spicy Stewed Beef & Pepper Sauce</p>
+          </div>
+          <!--Dish item 6: Efo Riro-->
+          <div class="dish-item">
+            <img src="images/vegetable.JPG" alt="A picture of Vegetable Soup (Efo Riro)">
+            <p class="dish-name">Vegetable Soup (Efo Riro)</p>
+          </div>
+
+        </div>
+      </section>
+
+      <!--Education Section-->
+      <section class="education-section">
+        <h2 class="edu-title">Education</h2>
+        <div class="edu-program">
+          <!--Education level: University-->
+          <div class="edu-card">
+            <div class="edu-icon">
+                🎓
+            </div>
+            <div class="edu-text">
+              <!--School Name-->
+              <a target="_blank" class="edu-school" href="https://icrgu.navitas.com/">
+                International College at Robert Gordon University
+              </a>
+              <!--Level of Study-->
+              <p class="edu-level">BSc(Hons) Computer Science - Year 1</p>
+            </div>
+          </div>
+          <!--Education level: High School-->
+          <div class="edu-card">
+            <div class="edu-icon">
+              🎓
+            </div>
+            <div class="edu-text">
+              <!--School Name-->
+              <a target="_blank" class="edu-school" href="https://www.landmark-college.org/">
+                Landmark college
+              </a>
+              <!--Level of Study-->
+              <p class="edu-level">High School</p>
+            </div>
+          </div>
+          <!--Education level: Primary School-->
+          <div class="edu-card">
+            <div class="edu-icon">
+                🎓
+            </div>
+            <div class="edu-text">
+              <!--School Name-->
+              <a target="_blank" class="edu-school" href="https://abbacoterieschool.com/">
+                Abba Coterie Schools
+              </a>
+              <!--Level of Study-->
+              <p class="edu-level">Primary School</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+                      <!--My Footer-->
+    <footer>
+      <!--My Social Media Icons and Links-->
+      <div class="social-links">
+        <a target="_blank" href="https://instagram.com/itskhadijahy" class="icon">
+          <img src="images/instagram.png" alt="Instagram logo">
+        </a>
+        <a target="_blank" href="https://linkedin.com/in/KhadijahYinusa" class="icon">
+          <img src="images/linkedin.png" alt="Linkedin logo">
+        </a>
+        <a target="_blank" href="https://github.com/yinusaKhadijah?tab=repositories" class="icon">
+          <img src="images/github.png" alt="Github logo">
+        </a>
+        <a target="_blank" href="mailto:126175@learning.icrgu.navitas.com" class="icon">
+          <img src="images/email.png" alt="Email logo">
+        </a>
+      </div>
+      <!--Copyright Text-->
+      <p class="footer-copy">
+        © 2026 Khadijah Damilola Yinusa. All rights reserved.
+      </p>
+    </footer>
+    <!--Back to Top Button-->
+    <button id="topBtn">↑</button>
+    <!--Connecting to JavaScript file-->
+    <script src="myScript.js"></script>
+
+  </body>
+</html>

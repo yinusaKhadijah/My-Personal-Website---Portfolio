@@ -1,0 +1,1020 @@
+/*Global Reset. Removes default browser spacing*/
+*{
+  margin: 0;                /*Removes default margin*/
+  padding: 0;               /*Removes default padding*/
+  box-sizing : border-box;  /*Makes width/height include padding and border*/
+}
+/*Base Styles for Entire Website*/
+html{
+  font-family: 'Poppins',sans-serif;
+  font-size: 16px;
+  color: #444;
+  scroll-behavior: smooth;  /*Smooth scrolling when clicking links*/
+}
+
+body{
+  line-height: 1.6;
+  background-color: #f7f7f7;
+  padding: 16px;
+}
+/*Heading Typography*/
+h1,h2,h3,h4{
+  font-family: 'Merriweather', serif;
+  color: #222;
+  font-weight: 700;
+  line-height: 1.3;
+}
+/*H1 for Page Titles*/
+h1{
+  font-size: 40px;
+  margin-bottom: 16px;
+}
+/*H2 for Section Titles*/
+h2{
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+/*H3 for Subsection Titles*/
+h3{
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+/*H4 for Minor Headings*/
+h4{
+  font-size: 18px;
+}
+/*Paragraph text for the body*/
+p{
+  font-size: 16px;
+  font-weight: 400;
+  margin-bottom: 16px;
+}
+/*Link style*/
+a{
+  font-family: inherit;
+  color: #52695a;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+}
+/*Hover effect*/
+a:hover{
+  color: #2f3f39;
+}
+
+.box{
+  background: #f7f7f7;
+  padding: 32px;
+  border-radius: 12px;                     /*Rounded corners*/
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08); /*Soft shadow for depth*/
+}
+/*Section spacing*/
+.section{
+  padding: 64px 8%; /*Top & Bottom for 64px, left & right for 8%*/
+}
+
+.btn{
+  background: #52695a;
+  color: white;
+  padding: 12px 25px;     /*Space inside the button*/
+  border-radius: 6px;     /*Slightly rounded edges*/
+  text-decoration: none;  /*Removes underline (for links)*/
+  transition: 0.3s;       /*Smooth hover effect*/
+}
+/*Navigation bar Layout*/
+nav{
+  width: 100%;  /*Makes nav span full width of the page*/
+}
+
+nav ul{
+  display: flex;  /*Places nav items in a row (horizontal layout)*/
+  align-items: center;
+  list-style-type: none;
+  justify-content: center;
+  gap: 32px;
+  padding: 0;
+  margin: 0;
+}
+/*Navigation links*/
+nav a{
+  text-decoration: none;
+  color: black;
+}
+/*Hover effect style for navigation items*/
+nav ul li a:hover{
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  color: #52695a;
+}
+
+
+/*Header (Navigation bar container)*/
+header{
+  display: flex;
+  align-items: center; /*Vertically centers items*/
+  justify-content: space-between;
+  height: 80px;
+  background: #cfd3cb;
+  border-top: 2px solid #f7f7f7;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 18px 40px;
+  position: sticky;    /*Keeps header fixed when scrolling*/
+  top: 0;             /*Sticks to the top page*/
+  z-index: 100;       /*Keeps header above other elements*/
+}
+/*Left section of the header (logo area)*/
+.leftHeader{
+  width: 15%;
+  display: flex;
+  align-items: center;
+}
+/*Logo styling*/
+.logo{
+  text-decoration: none;
+  font-size: 28px;
+  font-weight: 700;
+  color: #222;
+}
+/*Middle section (navigation links area)*/
+.middleHeader{
+  width: 55%;
+  display: flex;
+  justify-content: center;  /*Centers nav horizontally*/
+}
+/*Navigation list inside middle header*/
+.middleHeader nav ul{
+  display: flex;
+  gap: 25px;
+  list-style: none; /*Removes bullet points*/
+}
+/*Contact button section*/
+.rightHeader{
+  width: 30%;
+  display: flex;
+  justify-content: flex-end;  /*Pushes content to the right*/
+  align-items: center;
+  gap: 16px;
+}
+
+.contactBtn{
+  background: #52695a;  /*Button background colour*/
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 600; /*Semi-bold text*/
+  text-decoration: none;
+  transition: 0.3s ease;
+  font-size: 15px;
+}
+/*Contact-button hover effect*/
+.contactBtn:hover{
+  color: white;
+  background: #2f3f39;  /*Darker background when hovered*/
+}
+
+.menu-bar{
+  display: none;  /*Hidden on desktop view*/
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-right: 10px;
+}
+/* Mobile Layout */
+@media (max-width: 768px) {
+/*Styles inside here apply only on screens 768px or smaller*/
+  .middleHeader nav ul{
+    display: none;  /* Remove menu links from view*/
+  }
+  .rightHeader{
+    display: none; /*hide contact button*/
+  }
+  .menu-bar{
+    display: block; /*show menu bar*/
+  }
+  /*Mobile dropdown menu*/
+  .mobile-menu{
+    display: none;
+    flex-direction: column; /*Stack items vertically*/
+    background: white;
+    padding: 20px;
+    border-top: 1px solid #eee;
+  }
+  /*When menu is active */
+  .mobile-menu.show{
+    display: flex;  /*Show menu*/
+    flex-direction: column; /*Keep vertical layout*/
+  }
+  /*Mobile menu links*/
+  .mobile-menu a{
+    padding: 12px 0;  /*Vertical spacing between links*/
+    text-decoration: none;
+    color: #333;
+    font-size: 18px;
+  }
+}
+/*Hide mobile menu by default*/
+.mobile-menu{
+  display: none;  /*Ensures menu is hidden unless activated*/
+}
+
+
+/*Main Section style*/
+.hero{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 64px 8%;
+  gap: 48px;
+  margin-top: 40px;
+}
+
+.text-container{
+  flex: 1;  /*Takes equal available space*/
+}
+
+.text-container h5{
+  font-size: 14px;
+  letter-spacing: 2px;
+  color: #777;
+  margin-bottom: 8px;
+}
+
+.text-container h1{
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.text-container p{
+  font-size: 18px;;
+  line-height: 1.6;
+  max-width: 500px; /*Limits text width for better layout*/
+  color: #555;
+}
+
+.image-container{
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.image-container img{
+  width: 100%;
+  max-width: 380px;
+  border-radius: 15px;
+  object-fit: cover;  /*Ensures image fills container without distortion*/
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+/*About Me Section style*/
+.aboutme-section{
+  margin: 60px auto;
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 14px;
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  margin-bottom: 35px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.aboutme-section h2{
+  margin-bottom: 25px;
+  font-weight: 700;
+  font-size: 32px;
+  color: #1a1a1a;
+  position: relative;
+}
+/*Create an animated decorative underline*/
+.aboutme-section h2::after{
+  content: "";
+  width: 0; /*Starts at 0 for the animation effect*/
+  height: 3px;
+  background-color: #52695a;
+  display: block;
+  margin-top: 8px;
+  border-radius: 2px;
+  animation: expandLine 1.2s ease forwards; /*Trigger the expansion animation over 1.2 seconds*/
+}
+/*Keyframes to handle the width expansion of the underline*/
+@keyframes expandLine {
+  from{width: 0;}
+  to{width: 60px;}
+}
+
+.aboutme-section p{
+  font-size: 17px;
+  line-height: 1.7;
+  color: #444;
+  max-width: 100%;
+}
+/*Interest Section style*/
+.interest-header{
+  max-width: 900px;
+  margin: 70px auto 40px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.interest-header h1{
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.interest-header p{
+  font-size: 17px;
+  color: #555;
+  line-height: 1.7;
+}
+
+.interest-section{
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+/*Interest section Style*/
+.chapter{
+  margin-bottom: 80px;
+}
+
+.chapter h2{
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.chapter p{
+  font-size: 17px;
+  color: #444;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.chapter-banner{
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+/*Interest gallery layout*/
+.media-row{
+  display: flex;
+  flex-wrap: nowrap;  /*Prevents items from jumping to a new line*/
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.media-row img,
+.media-row video{
+  width: 30%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/*Background Style*/
+.background-section{
+  width: 100%;
+  padding: 40px 60px;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.title{
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #1a1a1a;
+  position: relative;
+}
+
+.title::after{
+  content: "";
+  width: 0;
+  height: 3px;
+  background-color: #52695a;
+  display: block;
+  margin-top: 8px;
+  border-radius: 2px;
+  animation: expandLine 1.2s ease forwards;
+}
+/*Increase width from 0 to 60px*/
+@keyframes expandLine {
+  from{width: 0;}
+  to{width: 60px;}
+}
+
+.hometown-box{
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 14px;
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  margin-bottom: 35px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.label{
+  font-size: 20px;
+  font-weight: 600;
+  color: #52695a;
+  letter-spacing: 2px;
+  margin-bottom: 5px;
+}
+
+.location{
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 0 15px 0;
+  color: #222;
+}
+
+.background-section p{
+  font-size: 17px;
+  line-height: 1.7;
+  color: #444;
+  max-width: 100%;
+}
+/*Video section style*/
+.video-section{
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+.video-section video{
+  width: 100%;
+  height: 450px;
+  display: block; /*Removes any buttom whitespace/gaps*/
+  border-radius: 12px;
+  object-fit: cover;
+  animation: fadeIn 1.2s ease forwards; /*Gradually fades the video in from transparent to visible when you load the page*/
+  opacity: 0; /*Start hidden*/
+}
+
+@keyframes fadeIn {
+  from{opacity: 0;} /*Completely transparent*/
+  to{opacity: 1;} /*Fully visible*/
+}
+/*Popular Spots style*/
+.popular-spots{
+  width: 100%;
+  margin: 0;
+  padding: 40px 60px;
+  margin-top: 25px;
+}
+
+.popular-spots h2{
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #1a1a1a;
+  position: relative;
+}
+
+.popular-spots p{
+  font-size: 17px;
+  color: #444;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.spots-gallery{
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;  /*Allows items to move to the next line*/
+  margin-top: 20px;
+}
+/*Individual item wrapper; uses flex to align the image and text side-by-side*/
+.spot-item{
+  display: flex;
+  gap: 20px;
+  margin-bottom: 10px;
+}
+
+.spot-item img{
+  width: 48%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.spot-item p{
+  margin-top: 8px;
+  font-size: 18px;
+  color: #333;
+}
+/*Popular Dishes styles*/
+.popular-dishes{
+  width: 100%;
+  padding: 40px 60px;
+  box-sizing: border-box;
+}
+
+.popular-dishes h2{
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #1a1a1a;
+  position: relative;
+}
+
+.popular-dishes p{
+  font-size: 17px;
+  line-height: 1.7;
+  color: #444;
+  margin-bottom: 25px;
+}
+
+.dish-gallery{
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.dish-item{
+  width: 30%;
+  text-align: center; /*Centers the dish name below the image*/
+}
+
+.dish-item img{
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.dish-name{
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+/*Education style*/
+.education-section{
+  width: 100%;
+  padding: 40px 60px;
+  box-sizing: border-box;
+}
+
+.edu-title{
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #1a1a1a;
+  position: relative;
+}
+
+.edu-title::after{
+  content: "";
+  width: 0;
+  height: 3px;
+  background-color: #52695a;
+  display: block;
+  margin-top: 8px;
+  border-radius: 2px;
+  animation: expandLine 1.2s ease forwards;
+}
+
+.edu-program:hover{
+  text-decoration: none;
+  font-size: 22px;
+  font-weight: bold;
+  color: #52695a;
+}
+
+.edu-card{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 14px;
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  position: relative;
+}
+
+.edu-icon{
+  font-size: 40px;
+  background: #52695a;
+  color: white;
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.edu-text{
+  display: flex;
+  flex-direction: column;
+}
+
+.edu-school{
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0;
+  color: #555;
+  text-decoration: none;
+}
+
+.edu-level{
+  font-size: 15px;
+  color: #555;
+  margin-top: 3px;
+}
+
+/*My Computer Science Journey style*/
+.computer-section{
+  width: 100%;
+  padding: 40px 60px;
+  margin-bottom: 8px;
+  box-sizing: border-box;
+}
+/*To align the Why computer science section and video side-by-side*/
+.cs-journey{
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 20px 40px;
+}
+
+.why-cs-text{
+  flex: 1;
+  max-width: 500px;
+}
+
+.why-cs-text p{
+  margin-bottom: 10px;
+}
+
+.video-wrapper{
+  flex: 1;
+}
+
+.video-wrapper video{
+  width: 100%;
+  height: 300px;
+  object-fit: contain;
+  background-color: #000; /*Adds black bars if the video doesn't fill the area*/
+  border-radius: 10px;
+}
+
+.journey{
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 14px;
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  margin-bottom: 15px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.cs-title{
+  font-size: 23px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #1a1a1a;
+}
+
+.cs-text{
+  font-size: 17px;
+  line-height: 1.7;
+  color: #444;
+  max-width: 100%;
+}
+/*Modules Taken style*/
+.modules-grid{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);  /*Defines two equal-width columns*/
+  gap: 25px;
+}
+
+.module-card{
+  background: #f7f7f7;
+  padding: 20px;
+  border-radius: 10px;
+  border-left: 4px solid #2f3f39; /*Adds a thick, dark vertical accent line to the left side*/
+}
+
+.module-card h3{
+  margin: 0 0 10px;
+  font-size: 20px;
+  color: #2f3f39;
+}
+
+.module-card p{
+  margin: 0;
+  font-size: 16px;
+  color: #444;
+  line-height: 1.6;
+}
+/*Programming language style*/
+.language-row{
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.lang-box{
+  padding: 12px 20px;
+  background: #52695a;
+  border: 1px solid #e5d4f7;
+  border-radius: 10px;
+  font-size: 16px;
+  color: white;
+  font-weight: 500;
+  min-width: 120px; /*Ensures all boxes have a consistent minimum size*/
+  text-align: center;
+}
+/*Helpful resources style*/
+.links-section{
+  padding: 40px 60px;
+  margin-top: 25px;
+}
+
+.links-box{
+  background: #f7f7f7;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.links-box h3{
+  font-size: 28px;
+  margin-bottom: 24px;
+  color: #222;
+}
+
+.link-item{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 16px 19px;
+  margin-bottom: 17px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #333;
+  font-size: 17px;
+  font-weight: 600;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  transition: 0.3s ease;
+}
+/*Triggers when the user moves their mouse over a link-item*/
+.link-item:hover{
+  transform: translateY(-3px);  /*Shifts the box up by 3 pixels for a lifted feel*/
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12); /*Deepens the shadow to emphasize the lift*/
+}
+
+.arrow{
+  font-size: 19px;
+  opacity: 0.7; /*Makes the arrow slightly more subtle than the text*/
+}
+/*Quote style*/
+.quote-slider{
+  width: 100%;
+  padding: 60px 20px;
+  background: #f8f5fa;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.quote-box{
+  max-width: 800px;
+  margin: 0 auto; /*Centers the box horizontally*/
+  display: none;  /*Hides the rest of the quote initially. Revealed via JavaScript.*/
+}
+/*The specific class that makes the quote visible*/
+.quote-box.active{
+  display: block; /*Shows the box when the .active class in JavaScript is applied*/
+  animation: fadeIn 0.8s ease;
+}
+
+.quote-text{
+  font-size: 28px;
+  font-weight: 500;
+  color: #222;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.quote-author{
+  font-size: 18px;
+  color: #555;
+}
+
+.quote-controls{
+  margin-top: 25px;
+}
+
+.quote-controls button{
+  background: #52695a;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  margin: 0 10px;
+  border-radius: 6px;
+  font-size: 20px;
+  cursor: pointer;  /*Changes the mouse icon to a hand on hover*/
+}
+
+/*Contact me Form style*/
+.form-section{
+  width: 100%;
+  padding: 20px 40px;
+  box-sizing: border-box;
+  margin-top: 0;
+}
+
+.contact-title{
+  font-size: 30px;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 25px;
+  color: #1a1a1a;
+  position: relative;
+}
+
+.contact-title::after{
+  content: "";
+  width: 0;
+  height: 3px;
+  background-color: #52695a;
+  display: block;
+  margin-top: 8px;
+  border-radius: 2px;
+  animation: expandLine 1.2s ease forwards;
+}
+
+.contact-form{
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 14px;
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  position: relative;
+  animation: floatUp 0.9s ease-out forwards;  /*Makes the form float up into view on page load*/
+  opacity: 0; /*Hidden initially so it can fade in while floating*/
+}
+
+@keyframes floatUp {
+  from{
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to{
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.input-group{
+  margin-bottom: 20px;
+}
+
+.input-group label{
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+  display: block; /*Forces the label onto its own line above the input*/
+  margin-bottom: 6px;
+}
+
+input, textarea{
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s ease;
+  box-sizing: border-box;
+}
+
+input:focus, textarea:focus{
+  border-color: #1f8a70;
+  box-shadow: 0 0 8px rgba(31, 138, 112, 0.3);
+}
+
+textarea{
+  height: 120px;
+  resize: none;
+}
+
+.send-btn{
+  background: #52695a;
+  color: white;
+  padding: 14px 22px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: 0.3s ease;
+  transform: translateY(-2px);
+}
+
+.send-btn:hover{
+  color: white;
+  background: #2f3f39;
+}
+
+
+/*Footer style*/
+footer{
+  padding: 48px 8%;
+  margin-top: 48px;
+  background: #f7f7f7;
+  text-align: center; /*Ensures all text elements in the footer are centered*/
+  border-top: 1px solid #e0e0e0;  /*A very thin line to separate the footer from the content above*/
+}
+
+.footer-contact h2{
+  font-size: 28px;
+  margin-bottom: 12px;
+  color: #222;
+}
+
+.footer-link{
+  font-size: 19px;
+  font-weight: 600;
+  color: #52695a;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.footer-link:hover{
+  color: #2f3f39;
+}
+
+.social-links{
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 15px 0 25px 0;
+}
+
+.social-links .icon{
+  width: 70px;
+  height: 70px;
+  border-radius: 50%; /*Makes the container a perfect circle*/
+  background: white;
+  border: 2px solid #e5e5e5;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s ease;
+  overflow: hidden; /*Ensures icons stay within the circle*/
+}
+
+.social-links .icon img{
+  width: 60%; /*Keeps the logo smaller than the circle for padding*/
+  height: 60%;
+  object-fit: contain;  /*Ensures the logo doesn't stretch*/
+}
+
+.social-links .icon:hover{
+  transform: translateY(-5px);  /*Lifts the icon up slightly*/
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); /*Deepens the shadow*/
+  border-color: #52695a;  /*and Changes the border to green*/
+}
+
+.footer-copy{
+  margin-top: 32px;
+  font-size: 15px;
+  color: #666;
+}
+
+/*Back to Top button style*/
+#topBtn{
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 12px 16px;
+  font-size: 20px;
+  background: #52695a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  display: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  transition: 0.3s ease;
+}
+
+#topBtn:hover{
+  background: #2f3f39;
+}

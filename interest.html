@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <!--Makes the webpage fit the screen size of the device.-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Google Fonts (Merriweather & Poppins)-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!--Connecting to CSS file-->
+    <link rel="stylesheet" href="master.css">
+    <!--Website Title-->
+    <title>Khadijah | Portfolio</title>
+  </head>
+  <body>
+
+                      <!--HEADER / Navigation Bar-->
+    <header>
+      <div class="leftHeader">
+        <!--Logo.-->
+        <a href="index.html" class="logo">Khadijah<span style="color: #52695a;">.</span></a>
+      </div>
+      <div class="middleHeader">
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="background.html">Background</a></li>
+            <li><a href="interest.html">CS Interests</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="rightHeader">
+        <!--Contact Button-->
+        <a target="_blank" href="contact.html" class="contactBtn">Contact</a>
+      </div>
+      <div class="menu-bar" id="menuBar">≡</div>
+    </header>
+
+    <!--Mobile Menu-->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="background.html">Background</a>
+      <a href="interest.html">CS Interests</a>
+      <a target="_blank" href="contact.html" class="contactBtn">Contact</a>
+    </div>
+
+                      <!--Main section-->
+    <main>
+      <section class="computer-section">
+        <h2 class="title">My Computer Science Journey</h2>
+        <!--Why Computer science section-->
+        <section class="cs-journey">
+          <div class="why-cs-text">
+            <h3>Why Computer Science?</h3>
+            <p>
+              My journey into Computer Science started with a shift in my interests
+              during senior secondary school, which eventually led me to discover
+              a passion for software and problem solving.
+            </p>
+            <p><em>Watch the video to learn more about my journey.</em></p>
+          </div>
+
+          <div class="video-wrapper">
+            <video controls>
+              <source src="images/cs.mp4" type="video/mp4">
+              Your browser does not suppport the video tag.
+            </video>
+          </div>
+        </section>
+
+      </section>
+      <!--My Motivation for Choosing Computer Science section-->
+      <section class="aboutme-section">
+        <div class="journey">
+        <h3 class="cs-title">What Inspired My Path</h3>
+          <p class="cs-text">
+            My interest in Computer Science is deeply personal. Growing up, I was
+            inspired by my dad, a computer engineer, whose work and dedication sparked
+            my curiousity about technology. That early exposure planted a seed of
+            curiousity, but it wasn't until senior secondary school that everything
+            clicked. Over time, this inspiration grew into a genuine interest in
+            building, learning, and exploring the world of computing.
+          </p>
+          <p class="cs-text">
+            As I continued my studies, this interest became more defined through my love
+            for Mathematics, Physics, and problem-solving. I enjoy the challenge of
+            thinking logically and finding creative ways to solve real-world problems.
+            Computer Science gives me the opportunity to combine these skills while
+            continuosly learning and growing.
+          </p>
+        </div>
+      </section>
+
+      <!--Modules Taken so far Section-->
+      <section class="computer-section">
+        <h3 class="cs-title">Modules Taken</h3>
+        <div class="modules-grid">
+          <!--Module 1-->
+          <div class="module-card">
+            <h3>Problem Solving and Modelling</h3>
+            <p>Applying logical reasoning and mathematical methods to solve computing problems</p>
+          </div>
+          <!--Module 2-->
+          <div class="module-card">
+            <h3>Computing Skills</h3>
+            <p>Learning C# programming and understanding how computer systems operate.</p>
+          </div>
+          <!--Module 3-->
+          <div class="module-card">
+            <h3>Exploring Computing Devices</h3>
+            <p>Building hardware-based programs using sensors, actuators and micro-controllers.</p>
+          </div>
+          <!--Module 4-->
+          <div class="module-card">
+            <h3>Interactive Learning Skills and Communication</h3>
+            <p>Improving academic writing, critical thinking and effective communication for university study.</p>
+          </div>
+          <!--Module 5-->
+          <div class="module-card">
+            <h3>Object Oriented Programming</h3>
+            <p>Building Java coding skills through object-oriented design, debugging, and testing.</p>
+          </div>
+          <!--Module 6-->
+          <div class="module-card">
+            <h3>Computing Systems and Networking</h3>
+            <p>Understanding computer systems and learning the fundamentals of networking and IP addressing.</p>
+          </div>
+          <!--Module 7-->
+          <div class="module-card">
+            <h3>Web UX</h3>
+            <p>Designing user-centered websites with a focus on usability, accessibility, and good information architecture</p>
+          </div>
+          <!--Module 8-->
+          <div class="module-card">
+            <h3>CyberSecurity Fundamentals</h3>
+            <p>Exploring cyber security fundamentals, ethical hacking, and defence methods.</p>
+          </div>
+
+        </div>
+      </section>
+
+      <!--Programming languages learnt so far Section-->
+      <section class="computer-section">
+        <h3 class="cs-title">Programming Languages I've Learned (So Far)</h3>
+        <div class="language-row">
+          <div class="lang-box">C#</div>
+          <div class="lang-box">Java</div>
+          <div class="lang-box">Python</div>
+          <div class="lang-box">HTML</div>
+          <div class="lang-box">CSS</div>
+          <div class="lang-box">JavaScript</div>
+          <div class="lang-box">BootStrap</div>
+        </div>
+      </section>
+
+      <!--My Future Plans with Computer Science Section-->
+      <section class="computer-section">
+        <div class="journey">
+          <h3 class="cs-title">Future Plans</h3>
+          <p class="cs-text">
+            As I continue my journey in computer science, I aim to keep learning
+            and developing my skills, especially in areas related to software and
+            problem-solving. I hope to use what I learn to create meaningful solutions
+            and continue growing both personally and professionally in the tech industry.
+          </p>
+        </div>
+      </section>
+
+      <!--Helpful Resources in Computer Science Section-->
+      <section class="links-section">
+        <div class="links-box">
+          <h3>Helpful Resources</h3>
+
+          <!--Stack Overflow link-->
+          <a target="_blank" class="link-item" href="https://stackoverflow.com/">
+            Stack Overflow
+            <span class="arrow">↗</span>
+          </a>
+          <!--freeCodeCamp link-->
+          <a target="_blank" class="link-item" href="https://www.freecodecamp.org/">
+            freeCodeCamp
+            <span class="arrow">↗</span>
+          </a>
+          <!--W3Schools link-->
+          <a target="_blank" class="link-item" href="https://www.w3schools.com/">
+            W3Schools
+            <span class="arrow">↗</span>
+          </a>
+          <!--MDN Web Docs link-->
+          <a target="_blank" class="link-item" href="https://developer.mozilla.org/en-US/">
+            MDN Web Docs
+            <span class="arrow">↗</span>
+          </a>
+          <!--Harvard’s CS50 online course link-->
+          <a target="_blank" class="link-item" href="https://www.edx.org/cs50">
+            CS50
+            <span class="arrow">↗</span>
+          </a>
+        </div>
+      </section>
+
+      <!--Some of my Favourite Quotes Section-->
+      <section class="quote-slider" id="slider">
+
+        <!--Quote 1-->
+        <div class="quote-box active">
+          <p class="quote-text">"One machine can do the work of fifty ordinary men. No machine can do the work of one extraordinary man."</p>
+          <span class="quote-author">— Elbert Hubbard</span>
+        </div>
+        <!--Quote 2-->
+        <div class="quote-box">
+          <p class="quote-text">"Technology is best when it brings people together."</p>
+          <span class="quote-author">— Matt Mullenweg</span>
+        </div>
+        <!--Quote 3-->
+        <div class="quote-box">
+          <p class="quote-text">"You can't solve a problem on the same level it was created."</p>
+          <span class="quote-author">— DigitalDefynd</span>
+        </div>
+        <!--Quote 4-->
+        <div class="quote-box">
+          <p class="quote-text">"The best way to predict the future is to invent it."</p>
+          <span class="quote-author">— Alan Kay</span>
+        </div>
+        <!--Quote 5-->
+        <div class="quote-box">
+          <p class="quote-text">"Success is not final; failure is not fatal: it is the courage to continue that counts."</p>
+          <span class="quote-author">— Winston Churchill</span>
+        </div>
+        <!--Quote 6-->
+        <div class="quote-box">
+          <p class="quote-text">"Without commitment you'll never start. But more importantly, without consistency you'll never finish"</p>
+          <span class="quote-author">— Denzel Washington</span>
+        </div>
+
+        <!--Button for navigating quotes forward and backward-->
+        <div class="quote-controls">
+          <!--&#10094(<) and &#10095(>), these numbers tell the browser to show arrow icons-->
+          <button onclick="prevQuote()">&#10094;</button>
+          <button onclick="nextQuote()">&#10095;</button>
+        </div>
+
+    </section>
+    </main>
+
+                      <!--My Footer-->
+    <footer>
+      <!--My Social Media Icons and Links-->
+      <div class="social-links">
+        <a  target="_blank" href="https://instagram.com/itskhadijahy" class="icon">
+          <img src="images/instagram.png" alt="Instagram logo">
+        </a>
+        <a  target="_blank" href="https://linkedin.com/in/KhadijahYinusa" class="icon">
+          <img src="images/linkedin.png" alt="Linkedin logo">
+        </a>
+        <a target="_blank" href="https://github.com/yinusaKhadijah?tab=repositories" class="icon">
+          <img src="images/github.png" alt="Github logo">
+        </a>
+        <a target="_blank" href="mailto:126175@learning.icrgu.navitas.com" class="icon">
+          <img src="images/email.png" alt="Email logo">
+        </a>
+      </div>
+      <!--Copyright Text-->
+      <p class="footer-copy">
+        © 2026 Khadijah Damilola Yinusa. All rights reserved.
+      </p>
+    </footer>
+    <!--Back to Top Button-->
+    <button id="topBtn">↑</button>
+    <!--Connecting to JavaScript file-->
+    <script src="myScript.js"></script>
+
+  </body>
+</html>

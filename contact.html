@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <!--Makes the webpage fit the screen size of the device.-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Google Fonts (Merriweather & Poppins)-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!--Connecting to CSS file-->
+    <link rel="stylesheet" href="master.css">
+    <!--Website Title-->
+    <title>Khadijah | Portfolio</title>
+  </head>
+  <body>
+
+                      <!--HEADER / Navigation Bar-->
+    <header>
+      <div class="leftHeader">
+        <!--Logo.-->
+        <a href="index.html" class="logo">Khadijah<span style="color: #52695a;">.</span></a>
+      </div>
+      <div class="middleHeader">
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="background.html">Background</a></li>
+            <li><a href="interest.html">CS Interests</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="rightHeader">
+        <!--Contact Button-->
+        <a target="_blank" href="contact.html" class="contactBtn">Contact</a>
+      </div>
+      <div class="menu-bar" id="menuBar">≡</div>
+    </header>
+
+    <!--Mobile Menu-->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="background.html">Background</a>
+      <a href="interest.html">CS Interests</a>
+      <a target="_blank" href="contact.html" class="contactBtn">Contact</a>
+    </div>
+
+                      <!--Main section-->
+    <main>
+      <!--Contact me Section-->
+      <section class="form-section">
+        <h2 class="contact-title">Contact Me</h2>
+
+        <form class="contact-form">
+          <!--Input: User's Name-->
+          <div class="input-group">
+            <label>Your Name *</label>
+            <input type="text" placeholder="Enter your name" required>
+          </div>
+          <!--Input: User's Email Address-->
+          <div class="input-group">
+            <label>Your Email *</label>
+            <input type="email" placeholder="name@email.com" required>
+          </div>
+          <!--Input: User's Message-->
+          <div class="input-group">
+            <label>Message *</label>
+            <textarea placeholder="Write your message here..." required></textarea>
+          </div>
+          <!--Submit Button-->
+          <button type="submit" class="send-btn">
+            Submit
+          </button>
+        </form>
+
+      </section>
+    </main>
+
+                      <!--My Footer-->
+    <footer>
+      <!--My Social Media Icons and Links-->
+      <div class="social-links">
+        <a target="_blank" href="https://instagram.com/itskhadijahy" class="icon">
+          <img src="images/instagram.png" alt="Instagram logo">
+        </a>
+        <a target="_blank" href="https://linkedin.com/in/KhadijahYinusa" class="icon">
+          <img src="images/linkedin.png" alt="Linkedin logo">
+        </a>
+        <a target="_blank" href="https://github.com/yinusaKhadijah?tab=repositories" class="icon">
+          <img src="images/github.png" alt="Github logo">
+        </a>
+        <a target="_blank" href="mailto:126175@learning.icrgu.navitas.com" class="icon">
+          <img src="images/email.png" alt="Email logo">
+        </a>
+      </div>
+      <!--Copyright Text-->
+      <p class="footer-copy">
+        © 2026 Khadijah Damilola Yinusa. All rights reserved.
+      </p>
+    </footer>
+    <!--Back to Top Button-->
+    <button id="topBtn">↑</button>
+    <!--Connecting to JavaScript file-->
+    <script src="myScript.js"></script>
+
+  </body>
+</html>
